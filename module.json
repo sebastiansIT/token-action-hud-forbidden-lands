@@ -50,8 +50,8 @@
         "compatibility": [
           {
             "minimum": "2.0.0",
-            "maximum": "2.2",
-            "verified": "2.2.1"
+            "maximum": "2.1",
+            "verified": "2.1.1"
           }
         ]
       }
