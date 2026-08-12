@@ -1,0 +1,22 @@
+{
+  "tokenActionHud": {
+    "template": {
+      "armor": "Rüstung",
+      "containers": "Rucksäcke",
+      "consumables": "Verbrauchsgüter",
+      "equipment": "Ausrüstung",
+      "inventory": "Inventar",
+      "item": "Item",
+      "weapons": "Waffen",
+      "treasure": "Schatz",
+      "settings": {
+        "displayUnequipped": {
+          "hint": "Anzeige von Gegenständen im HUD die nicht ausgerüstet sind",
+          "name": "Nicht ausgerüstet anzeigen"
+        }
+      },
+      "weaponTooltipParry": "Drücke <kbd>Shift</kbd> und klicke zum <em>Parieren</em>",
+      "weaponTooltipDisarm": "Drücke <kbd>Alt</kbd> und klicke zu <em>Entwaffnen</em>"
+    }
+  }
+}
